@@ -15,7 +15,7 @@
 ### Зависимости
 Для работы проекта необходимы следующие зависимости:
 
-1. Go (версия 1.18 или выше).
+1. Go (версия 1.23 или выше).
 2. PostgreSQL.
 3. Библиотеки:
    - `gorm.io/driver/postgres` для работы с базой данных PostgreSQL.
@@ -27,3 +27,15 @@
 go get github.com/PuerkitoBio/goquery
 go get -u gorm.io/driver/postgres
 go get -u gorm.io/gorm
+
+## Настройка базы данных
+1. Перед запуском убедитесь, что у вас установлен и настроен PostgreSQL.
+2. Создайте базу данных mydb.
+3. Убедитесь, что у вас есть доступ к базе данных с правами на создание таблиц.
+4. В файле main.go укажите правильные данные для подключения к базе данных:
+   - dsn := "host=localhost user=postgres password=YOURPASSWORD dbname=mydb port=5432 sslmode=disable"
+
+## Запуск
+Для запуска проекта выполните команду: 
+```bash
+go run main.go
