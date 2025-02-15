@@ -27,6 +27,7 @@
 go get github.com/PuerkitoBio/goquery
 go get -u gorm.io/driver/postgres
 go get -u gorm.io/gorm
+```
 
 ## Настройка базы данных
 1. Перед запуском убедитесь, что у вас установлен и настроен PostgreSQL.
@@ -39,3 +40,4 @@ go get -u gorm.io/gorm
 Для запуска проекта выполните команду: 
 ```bash
 go run main.go
+```
